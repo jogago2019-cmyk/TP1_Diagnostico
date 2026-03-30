@@ -1,12 +1,12 @@
 # TP1 DIAGNOSTICO
 programación de app para dispositivos moviles
-1 - ¿A qué nos referimos cuando hablamos de APP?
+## 1 - ¿A qué nos referimos cuando hablamos de APP?
 Una APP es un programa diseñado para en dispositivos móviles. Su objetivo es permitir que el usuario final realice una tarea específica, como comunicarse, acceder a información, entretenerse o utilizar servicios digitales mediante una interfaz gráfica.
-2 - ¿Qué es el Frontend y qué es el Backend?Da una definición con sus palabras y explique cómo se comunican habitualmente
+## 2 - ¿Qué es el Frontend y qué es el Backend?Da una definición con sus palabras y explique cómo se comunican habitualmente
 El Frontend es la parte de la aplicación con la que el usuario interactúa directamente. Incluye la interfaz gráfica, botones, formularios y pantallas que permiten usar la aplicación.
 El Backend es la parte del sistema que funciona en el servidor y se encarga de procesar la lógica de la aplicación, gestionar la base de datos y manejar la información.
 Ambas partes se comunican normalmente a través de APIs,para enviar y recibir datos entre el cliente (app) y el servidor.
-3 - ¿Qué es una API REST? ¿Cuál es su función principal cuando desarrollamos  una aplicación para dispositivo moviles?
+## 3 - ¿Qué es una API REST? ¿Cuál es su función principal cuando desarrollamos  una aplicación para dispositivo moviles?
 Una API REST es un tipo de interfaz de programación que permite la comunicación entre diferentes sistemas a través de internet utilizando protocolos HTTP.
 Su función principal en una aplicación móvil es permitir que la app interactúe con un servidor, enviando solicitudes para obtener, guardar o modificar información en una base de datos
 4 - ¿Qué es el formato JSON? Escribe un ejemplo simple de cómo se vería un objeto “Alumno” con nombre, apellidó y una lista de 3 notas en este formato
